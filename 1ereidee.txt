@@ -1,0 +1,37 @@
+0: couleur blanc, nom l'origine, effet sablier: choissisez un joueur si sa carte ne se défausse pas alors cette carte est défaussée ,image un soleil blanc avec des reflets jaunes avec une main blanche en bas qui semble nous le donner
+1: l'ancienne 1
+2: la paresse que je t'ai demande de generer mais son chiffre change donc pour 2
+3: l'ancienn 2
+4: l'ancienne 3 
+5: l'ancienne 4
+6: l'ancienne 5 
+7: l'ancienne 6
+8: l'ancienne 7
+9: l'envie que je t'ai demande de generer mais son chiffre change et son effet change pour dire: Défausser cette carte si une autre carte des 7 péchés capitaux est jouée
+10: l'ancienne 8
+11: l'ancienne 9
+12: l'ancienne 10
+13: l'ancienne 11
+14: l'ancienne 14
+15: l'ancienne 13
+16: l'ancienne 12 
+17: couleur jaune, nom l'avarice, effet sablier Défausser cette carte si il y as une fois une carte de valeur inférieur et supérieur à celle-ci, image; une main blanche qui tient avec deux doigts vers le haut une pièce jaune avec un un lion comme logo
+18: l'ancienne 15
+19: l'ancienne 16
+20: l'ancienne 17
+21: l'ancienne 18
+22: couleur rouge, nom la gourmandise, effet éclair: Choissisez une carte (logo des cartes vertes,jaunes,rouges,bleues) et copier son effet, image une pomme rouge pris par le bas par une main blanche, des vers jaune sortent de la pomme et la main possédent un bracelet bicolore bleue et vert
+23: l'ancienne 19 
+24: l'ancienne 20
+25: l'ancienne 21
+26: l'ancienne 23
+27: l'ancienne 22
+28: l'ancienne 24
+29: couleur rouge, nom la luxure, effet éclair: Toutes les prochaines cartes devront etre joué face caché, image un lapin blanc au yeux rouges avec un collier de prison jaune attache a une chaine jaune qui remonte vers le haut
+30: l'ancienne 25
+31: l'ancienne 26
+32: l'ancienne 27
+33: l'ancienne 28
+34: l'ancienne 29
+35 à 41: l'absolu (le meme que les anciennes 30 à 35)
+42: couleur noir, la fin, effet sablier: choissisez un joueur sa carte ne pourras pas etre défaussée, image le meme soleil que pour la carte 0 (l'origine) mais brise en morceau et cette fois une main blanche au millieu ressere comme si elle avait brise le soleil
